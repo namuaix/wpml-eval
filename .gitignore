@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Local eval artifacts
+dataset/
+output/
+*.log
+.DS_Store
